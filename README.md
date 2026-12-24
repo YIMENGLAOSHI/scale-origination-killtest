@@ -4,8 +4,8 @@
 
 
 > [!NOTE]
-> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-11 · 14 次提交 · **地基线 · TOE-SYLVA**
-> 🏠 [账户主页](https://github.com/yimeng2026) ｜ 🗂 [全目录 garden-index](https://github.com/yimeng2026/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/yimeng2026/garden-registry)
+> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-25 · 提交历史见 [commits](https://github.com/YIMENGLAOSHI/scale-origination-killtest/commits/main) · **地基线 · TOE-SYLVA**
+> 🏠 [账户主页](https://github.com/YIMENGLAOSHI) ｜ 🗂 [全目录 garden-index](https://github.com/YIMENGLAOSHI/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/YIMENGLAOSHI/garden-registry)
 
 一个**窄、可证伪、机器可检**的前沿断言审计 pilot，模板取自 FLORA（中间层押注 + 独立零对照）与 `toe-nullcone-pilot`（REPORT + RUN_LOG + 可复算）。目标：把 TOE‑SYLVA `framework/09` 里“W 质量/费米常数由因果网络**涌现推导**”这一断言，判成**可核的**结论，而不是再写一段散文。
 
@@ -70,10 +70,10 @@ MIT（可商用；见 `LICENSE`）。引用的 SM 结果版权归其原作者。
 
 | 项目 | 关系 |
 |---|---|
-| [TOE-SYLVA](https://github.com/yimeng2026/TOE-SYLVA) | framework/09 窄可证伪 pilot |
+| [TOE-SYLVA](https://github.com/YIMENGLAOSHI/TOE-SYLVA) | framework/09 窄可证伪 pilot |
 
-**完整目录**：[garden-index](https://github.com/yimeng2026/garden-index)
+**完整目录**：[garden-index](https://github.com/YIMENGLAOSHI/garden-index)
 
 ---
 
-**跨线连接层**：[映射表](https://github.com/yimeng2026/garden-crosswalk) · [领域模板](https://github.com/yimeng2026/garden-templates) · [端到端演示](https://github.com/yimeng2026/garden-demo) · [总索引](https://github.com/yimeng2026/garden-index)
+**跨线连接层**：[映射表](https://github.com/YIMENGLAOSHI/garden-crosswalk) · [领域模板](https://github.com/YIMENGLAOSHI/garden-templates) · [端到端演示](https://github.com/YIMENGLAOSHI/garden-demo) · [总索引](https://github.com/YIMENGLAOSHI/garden-index)
